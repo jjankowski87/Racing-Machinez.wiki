@@ -6,7 +6,8 @@ It allows to display speed, revs and current gear. You could watch how it looks 
 ## How it works
 .NET application reads state of game and sends it through COM port to Arduino controller, which parses message and displays proper information on cluster. 
 ### System architecture
+![System Architecture](https://cloud.githubusercontent.com/assets/24436849/20978017/98e9a3ba-bca7-11e6-9859-3d9eb2672aa7.png)
 
-## Details of Windows application 
+### Windows part
 
-## Details of device application [code](https://github.com/jjankowski87/Racing-Machinez/tree/develop/src/device/RacingMachinez.ArdunioUnoCluster)
+### Device part
